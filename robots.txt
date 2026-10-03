@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ateliernumerique37-tech.github.io/hub-numerique/sitemap.xml
+Sitemap: https://ateliernumerique37-tech.github.io/pendu-accessible/sitemap.xml
+Sitemap: https://ateliernumerique37-tech.github.io/petits-chevaux/sitemap.xml
